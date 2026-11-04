@@ -1,0 +1,7 @@
+.env
+node_modules/
+client/node_modules/
+.git/
+dist/
+client/dist/
+.history/
