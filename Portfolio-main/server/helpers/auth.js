@@ -1,6 +1,6 @@
-
 const { expressjwt } = require('express-jwt');
 const config = require('../../config/config');
+const User = require('../models/user');
 
 const requireSignin = expressjwt({
     secret: config.jwtSecret,
@@ -22,7 +22,24 @@ const hasAuthorization = (req, res, next) => {
     next();
 };
 
+const isAdmin = async (req, res, next) => {
+    try {
+        const user = await User.findById(req.auth._id);
+
+        if (!user || user.role !== 'admin') {
+            return res.status(403).json({
+                error: 'Admin access only'
+            });
+        }
+
+        next();
+    } catch (error) {
+        next(error);
+    }
+};
+
 module.exports = {
     requireSignin,
-    hasAuthorization
+    hasAuthorization,
+    isAdmin
 };

@@ -1,4 +1,3 @@
-
 const mongoose = require('mongoose');
 const crypto = require('crypto');
 
@@ -27,7 +26,13 @@ const userSchema = new mongoose.Schema({
         type: String,
         required: 'Password is required'
     },
-    salt: String
+    salt: String,
+
+    role: {
+        type: String,
+        enum: ['user', 'admin'],
+        default: 'user'
+    }
 });
 
 userSchema.virtual('password')

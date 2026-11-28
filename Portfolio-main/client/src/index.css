@@ -231,3 +231,89 @@ footer p {
     padding: 20px;
   }
 }
+.record-card {
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.record-card p {
+    margin-bottom: 8px;
+}
+
+.record-card .button {
+    margin-right: 10px;
+}
+
+.delete-button {
+    background-color: #dc2626;
+}
+
+.delete-button:hover {
+    background-color: #b91c1c;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+nav div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav .button {
+    margin-top: 0;
+}
+
+.contact-form {
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.page > h2 {
+    margin-top: 30px;
+}nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 25px;
+    gap: 15px;
+}
+
+nav > div {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 15px;
+}
+
+nav a {
+    white-space: nowrap;
+    font-size: 14px;
+    margin: 0;
+}
+
+nav span {
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+nav .button {
+    white-space: nowrap;
+    padding: 10px 15px;
+    margin: 0;
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+    nav > div {
+        flex-wrap: wrap;
+    }
+}
