@@ -11,6 +11,6 @@ test("Home page displays the welcome title", () => {
   );
 
   expect(
-    screen.getByText("Welcome to My Portfolio")
+    screen.getByText("Welcome to My Portfolio - Final Release")
   ).toBeTruthy();
 });
