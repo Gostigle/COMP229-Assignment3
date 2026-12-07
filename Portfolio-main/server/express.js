@@ -1,4 +1,5 @@
 const express = require('express');
+const path = require('path');
 
 const contactRoutes = require('./routes/contact');
 const projectRoutes = require('./routes/project');
@@ -18,10 +19,11 @@ app.use('/api/users', userRoutes);
 
 app.use(authRoutes);
 
-app.get('/', (req, res) => {
-    res.json({
-        message: 'Welcome to My Portfolio application.'
-    });
+// Frontend
+app.use(express.static(path.join(__dirname, '../client/dist')));
+
+app.get('/{*splat}', (req, res) => {
+    res.sendFile(path.join(__dirname, '../client/dist/index.html'));
 });
 
 // Error handling
