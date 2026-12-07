@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 function Home() {
   return (
     <div className="page">
-      <h1>Welcome to My Portfolio</h1>
+      <h1>Welcome to My Portfolio - Final Release</h1>
 
       <h2>Software Engineering Technology - AI Student</h2>
 
